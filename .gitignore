@@ -1,0 +1,25 @@
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Кэш Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+
+# Временные файлы и модели
+*.log
+*.tmp
+*.pkl
+
+# Настройки редактора и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
