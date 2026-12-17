@@ -23,3 +23,7 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+# Локальные файлы ДЗ 2
+mlruns/
+local_predictions/
+.pytest_cache/
